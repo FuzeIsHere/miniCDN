@@ -1,0 +1,19 @@
+# Maven output directory (compiled .class files and .jar artifacts)
+target/
+
+# Local testing and dummy files
+local/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Node.js dependencies (for your test Express server)
+node_modules/
+
+# OS specific files
+.DS_Store
+Thumbs.db
